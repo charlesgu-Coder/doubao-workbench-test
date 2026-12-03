@@ -453,6 +453,23 @@ body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;b
   <a class="mirror-link" href="../方方_镜像.html" target="_blank" rel="noopener">鑫浦商行镜像</a>
   <a class="mirror-link" href="../吴丹_镜像.html" target="_blank" rel="noopener">mr韩镜像</a>
 </div>
+<script>
+/* 清单 0.40：镜像入口必须带上当前 sharecode（平台站每个地址都校验，写死或相对裸链会 403） */
+(function(){
+  try{
+    var m=(location.search||'').match(/[?&]sharecode=([^&#]+)/);
+    if(!m) return;
+    var q='sharecode='+m[1];
+    var as=document.querySelectorAll('a.mirror-link');
+    for(var i=0;i<as.length;i++){
+      var h=as[i].getAttribute('href');
+      if(h.indexOf('sharecode=')<0){
+        as[i].setAttribute('href', h+(h.indexOf('?')<0?'?':'&')+q);
+      }
+    }
+  }catch(e){}
+})();
+</script>
 <div class="period-cal-pop" id="periodCalPop">
   <div class="pcal-head">
     <button type="button" class="pcal-nav" id="pcalPrev">‹</button>
