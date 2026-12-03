@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>鑫浦账本 · 11.25–12.2 八天</title>
 <style>
-:root{--bg:#f5f6f8;--card:#fff;--line:#e3e6ec;--txt:#1c2333;--sub:#6b7280;--acc:#c62828;--ok:#2e7d32;--warn:#ef6c00}
+:root{--bg:#f5f6f8;--card:#fff;--line:#e3e6ec;--txt:#1c2333;--sub:#6b7280;--acc:#c62828;--ok:#2e7d32;--warn:#ef6c00;--gray:#6b7280}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
 .wrap{max-width:960px;margin:0 auto;padding:28px 18px 60px}
@@ -18,40 +18,43 @@ h1{font-size:22px;margin:0 0 6px}
 .m{font-size:12px;color:var(--sub);margin-top:4px}
 .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;margin-top:9px}
 .ok{background:#e8f5e9;color:var(--ok)}
-.miss{background:#fff3e0;color:var(--warn)}
-.card.missing{opacity:.85;cursor:default}
-.note{margin-top:26px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:13px;color:var(--sub)}
-.note b{color:var(--txt)}
+.rest{background:#eceff1;color:var(--gray)}
+.note{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:13.5px;line-height:1.85}
+.note b{color:var(--acc)}
+.note code{background:#f3f4f6;padding:1px 5px;border-radius:4px;font-size:12.5px}
+.sec{margin-top:8px}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>鑫浦账本 · 11.25 – 12.2</h1>
-  <div class="sub">账期日按 22:30 日切（左闭右开）；记账归属＝账单生成日；金额均由脚本计算。</div>
+  <h1>鑫浦账本 · 11.25–12.2 八天</h1>
+  <div class="sub">账期日口径 22:30→次日 22:30（左闭右开）；数字全部脚本直读源表重算，母版只作结构样式基准。</div>
   <div class="grid">
     <a class="card" href="1125/index.html"><div class="d">11.25</div><div class="m">账期 20261125</div><span class="tag ok">已出账</span></a>
     <a class="card" href="1126/index.html"><div class="d">11.26</div><div class="m">账期 20261126</div><span class="tag ok">已出账</span></a>
     <a class="card" href="1127/index.html"><div class="d">11.27</div><div class="m">账期 20261127</div><span class="tag ok">已出账</span></a>
     <a class="card" href="1128/index.html"><div class="d">11.28</div><div class="m">账期 20261128</div><span class="tag ok">已出账</span></a>
-    <div class="card missing"><div class="d">11.29</div><div class="m">账期 20261129</div><span class="tag miss">源表缺失 · 未出账</span></div>
-    <div class="card missing"><div class="d">11.30</div><div class="m">账期 20261130</div><span class="tag miss">源表缺失 · 未出账</span></div>
+    <a class="card" href="1129/index.html"><div class="d">11.29</div><div class="m">账期 20261129</div><span class="tag rest">休息日 · 无业务</span></a>
+    <a class="card" href="1130/index.html"><div class="d">11.30</div><div class="m">账期 20261130</div><span class="tag ok">已出账</span></a>
     <a class="card" href="1201/index.html"><div class="d">12.01</div><div class="m">账期 20261201</div><span class="tag ok">已出账</span></a>
     <a class="card" href="1202/index.html"><div class="d">12.02</div><div class="m">账期 20261202</div><span class="tag ok">已出账</span></a>
   </div>
   <div class="note">
-    <b>11.29 / 11.30 未出账原因（原文取证，不是漏抓）：</b><br>
-    · 11.29 全天两线仅 4 条表格播报，全在「每日利润群」补 11.25–11.27 历史利润表，当天无采购表/采购单/库存/顾超截单；吴丹账单是 11.30 19:18 才发。<br>
-    · 11.30 两线发了采购三表、库存、发货金额，但 11.30 账单至 12.2 结束都未发出，12.1 也未补发。<br>
-    · 缺双线截单表就无法按同一口径出账，故这两期如实标记，不拿别的表顶替、不估数。
-  </div>
-  <div class="note">
-    <b>媒体托管：</b>本页与各账期的图片、表格附件一律托管在 GitHub Pages（
-    <a href="https://charlesgu-coder.github.io/doubao-workbench-test/xinpu-8days/assets/img/" target="_blank">xinpu-8days/assets/img</a>），
-    <b>原图字节、未转 WebP、未压缩</b>；本站只承载 HTML 与结构，不打包原图。<br>
-    <b>11.22–11.24（口径修复版）</b>另有三个账本：
-    <a href="https://charlesgu-coder.github.io/doubao-workbench-test/redo-20261203/1122/" target="_blank">11.22</a> ·
-    <a href="https://charlesgu-coder.github.io/doubao-workbench-test/redo-20261203/1123/" target="_blank">11.23</a> ·
-    <a href="https://charlesgu-coder.github.io/doubao-workbench-test/redo-20261203/1124/" target="_blank">11.24</a>
+    <div class="sec"><b>11.29 是休息日，不是缺表</b><br>
+    2026-11-29 为周日，全店休息一天，无销售、无收款、无采购、无发货。该期只出空账，成本与利润不出数；
+    不挂缺表、不造数、不拿相邻日期的表顶替（清单 0.29 / 闸门 C69）。</div>
+    <div class="sec"><b>11.30 的结单表在共同群，文件名日期是人工笔误</b><br>
+    11.30 19:18 首发 <code>11月29号账单吴丹 60292.5元.xlsx</code>（少 11 条，作废）；19:59 重发
+    <code>11月29号账单吴丹.xlsx</code>（62,160.5，采用）；20:00 发 <code>10月30号账单.xlsx</code>（顾超 57,733）。
+    两张都是 11.30 的客服结单表，按消息发送时间归 11.30（清单 0.27 / 闸门 C68），不按文件名日期。</div>
+    <div class="sec"><b>四类表是一条因果链，口径分离不硬凑</b><br>
+    结单表（客服，晚 19–20 点）＝卖与收；发货金额表（冰点采购，晚 22:26）＝发了多少货、纯货值；
+    采购单／采购表＝向档口采购的成本；库存表＝期末余量。<br>
+    11.30 结单额 119,893.5 − 发货额 119,224.5 = 669.00，恰好等于两条线运费代收（顾超 297 + 吴丹 372），
+    是口径差不是错，各按各口径用（清单 0.28 / 闸门 C70）。</div>
+    <div class="sec"><b>图片走外链图床</b><br>
+    原图原字节托管在 GitHub，页面通过 jsDelivr（图片）与 GitHub Pages（表格）直链读取；
+    平台包只放 HTML。逐张可核：<a href="media-manifest.json">media-manifest.json</a>。</div>
   </div>
 </div>
 </body>
